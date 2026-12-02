@@ -1,4 +1,4 @@
-# Extracted from blazer-ota-cp2a.260605.012
+# Extracted from blazer-ota-cp4a.261105.040.a1
 
 # Lockscreen clocks
 system_ext/priv-app/SystemUIClocks-BigNum/SystemUIClocks-BigNum.apk
